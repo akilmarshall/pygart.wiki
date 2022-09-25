@@ -131,7 +131,7 @@
 ## November
 
 <p align="center">
-<img src=https://imgur.com/BVlmSMI alt=""/>
+<img src=https://imgur.com/BVlmSMI.png alt=""/>
 </p>
 
 - 61
